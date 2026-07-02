@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masa - ქართული რესტორანი</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cookie Notification -->
+  <div class="cookie" id="cookie">
+    <p>ჩვენ ვიყენებთ cookie-ებს 🍪</p>
+    <button id="cookieBtn">მიღება</button>
+  </div>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="header-inner">
+      <div class="logo">Masa</div>
+      <nav id="nav">
+        <a href="#about">ჩვენ შესახებ</a>
+        <a href="#menu">მენიუ</a>
+        <a href="#recipes">რეცეპტები</a>
+        <a href="#contact">კონტაქტი</a>
+      </nav>
+      <button class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>ქართული სამზარეულო</h1>
+      <p>სახლის გემო, ახლებური მზერით</p>
+      <a href="#menu" class="btn">მენიუს ნახვა</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2>ჩვენ შესახებ</h2>
+      <p>Masa გაიხსნა 2018 წელს თბილისში, ერთი მარტივი ოცნებით — ქართული სამზარეულოს სიყვარულის გაზიარება. ჩვენი მიზანია ქართული კულინარიული ტრადიციების შენარჩუნება თანამედროვე სტილში. ყოველ კერძს ვამზადებთ ადგილობრივი ფერმებიდან მოტანილი, სეზონური პროდუქტებით — რადგან ჩვენ გვჯერა, რომ კარგი საჭმელი იწყება კარგი ინგრედიენტებიდან. Masa-ში ყოველი ვიზიტი</p>
+      <div class="stats">
+        <div class="stat"><strong>6+</strong><span>წელი</span></div>
+        <div class="stat"><strong>40+</strong><span>კერძი</span></div>
+        <div class="stat"><strong>12</strong><span>პარტნიორი</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <h2>ჩვენი მენიუ</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1746185601009-3ddac4b23121?q=80&w=1175&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"ხაჭაპური" />
+          <h3>ხაჭაპური</h3>
+          <p>სულგუნი, კვერცხი, კარაქი</p>
+          <span class="price">22 ₾</span>
+        </div>
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1687686515394-5f5b7d50b01b?q=80&w=1111&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="ხინკალი" />
+          <h3>ხინკალი</h3>
+          <p>საქონლის ხორცი, ახალი მწვანილი</p>
+          <span class="price">18 ₾</span>
+        </div>
+        <div class="menu-card">
+          <img src="https://media.istockphoto.com/id/1784096694/photo/satsivi-chicken-in-walnut-sauce-baghe-cold-dish-georgian-cuisine-homemade-no-people.webp?a=1&b=1&s=612x612&w=0&k=20&c=AJfbqBaVSM7AxHLnzVSrMPKw7-YCrn_ks3Dllm7r3D4=" alt="საცივი" />
+          <h3>საცივი</h3>
+          <p>ქათმის ხორცი, ნიგოზი, კვერცხი</p>
+          <span class="price">35 ₾</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipes from API -->
+  <section class="recipes" id="recipes">
+    <div class="container">
+      <h2>შთაგონება სამზარეულოდან</h2>
+      <div class="recipes-grid" id="recipesGrid">
+        <p>იტვირთება...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>კონტაქტი</h2>
+      <div class="contact-info">
+        <p>📍 შარდენის ქ. 12, თბილისი</p>
+        <p>📞 +995 32 200 00 00</p>
+        <p>🕐 ყოველდღე 12:00 - 23:00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2024 Masa Restaurant</p>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
